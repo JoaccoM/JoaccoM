@@ -52,7 +52,10 @@ Open to technical collaborations, security research, software projects, business
 [![Email](https://img.shields.io/badge/Email-Contact-0D9488?style=flat-square&logo=gmail&logoColor=white)](mailto:joaqu2091@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-JoaccoM-334155?style=flat-square&logo=github&logoColor=white)](https://github.com/JoaccoM)
 
-<!-- Add verified Instagram and Discord profile links here. -->
+[![Instagram](https://img.shields.io/badge/Instagram-@joaccoom-334155?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/joaccoom/)
+![Discord: tdssserv](https://img.shields.io/badge/Discord-tdssserv-334155?style=flat-square&logo=discord&logoColor=white)
+
+Discord: `tdssserv`
 
 <details>
 <summary>GitHub activity &amp; public statistics</summary>
